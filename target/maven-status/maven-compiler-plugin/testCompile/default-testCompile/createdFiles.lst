@@ -1,0 +1,6 @@
+Base/BaseTest.class
+Tests/Tc01Test.class
+Pages/LoginPage.class
+FactoryUtility/ScreenshotUtils.class
+FactoryUtility/DBUtils.class
+FactoryUtility/DriverFactory.class
